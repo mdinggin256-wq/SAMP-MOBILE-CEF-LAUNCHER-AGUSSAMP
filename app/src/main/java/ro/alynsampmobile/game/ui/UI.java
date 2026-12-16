@@ -1,3 +1,5 @@
+public void sendCefEvent(int id, String event, String data) {
+}
 package ro.alynsampmobile.game.ui;
 
 import android.content.Context;
