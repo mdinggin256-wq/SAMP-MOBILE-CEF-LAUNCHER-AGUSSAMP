@@ -1,5 +1,3 @@
-public void sendCefEvent(int id, String event, String data) {
-}
 package ro.alynsampmobile.game.ui;
 
 import android.content.Context;
@@ -81,7 +79,9 @@ public class UI implements ButtonPanel.Listener, Voice.Listener, Dialog.Listener
             showWantedLevel(true);
         }
     }
-
+    public void sendCefEvent(int id, String event, String data) {
+    }
+}
     public void onBackPressed() {
         if (keyboard != null && keyboard.isVisible()) {
             showKeyboard(false);
