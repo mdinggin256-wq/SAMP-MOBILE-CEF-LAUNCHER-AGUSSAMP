@@ -81,7 +81,6 @@ public class UI implements ButtonPanel.Listener, Voice.Listener, Dialog.Listener
     }
     public void sendCefEvent(int id, String event, String data) {
     }
-}
     public void onBackPressed() {
         if (keyboard != null && keyboard.isVisible()) {
             showKeyboard(false);
