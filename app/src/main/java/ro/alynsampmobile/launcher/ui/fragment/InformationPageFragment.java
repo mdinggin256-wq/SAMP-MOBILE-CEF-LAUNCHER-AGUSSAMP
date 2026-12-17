@@ -25,7 +25,7 @@ import ro.alynsampmobile.launcher.utils.Utils;
 
 @Obfuscate
 public class InformationPageFragment extends Fragment {
-    private static final String DEFAULT_HOST = "192.168.42.41";
+    private static final String DEFAULT_HOST = "104.234.180.175";
     private static final int DEFAULT_PORT = 7777;
 
     private FragmentInformationPageBinding binding;
